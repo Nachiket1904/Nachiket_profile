@@ -6,9 +6,9 @@
   "to": "2026-12-16"
  },
  "stats": {
-  "total": 247,
-  "active_days": 108,
-  "current_streak": 1,
+  "total": 248,
+  "active_days": 109,
+  "current_streak": 2,
   "longest_streak": 72,
   "best_day": {
    "date": "2026-09-04",
@@ -29,7 +29,7 @@
   "2026-09": 50,
   "2026-10": 64,
   "2026-11": 47,
-  "2026-12": 13
+  "2026-12": 14
  },
  "days": [
   {
@@ -1869,8 +1869,8 @@
   },
   {
    "date": "2026-12-16",
-   "level": 0,
-   "count": 0
+   "level": 1,
+   "count": 1
   }
  ]
 }
